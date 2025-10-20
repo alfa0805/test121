@@ -1,0 +1,35 @@
+.header .container {
+  background-color: rgb(12, 140, 145);
+  max-width: 1240px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header--logo {
+  background-color: aqua;
+  width: 200px;
+  height: 100px;
+}
+.header--logo--href {
+  width: 100%;
+  height: 100%;
+}
+.header--logo--href-img {
+  width: 100%;
+  height: 100%;
+}
+.header__nav {
+  background-color: rgb(12, 140, 145);
+  width: 50%;
+}
+.header__nav ul {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  list-style: none;
+  padding: 0 20px;
+}
+.header__nav ul li a {
+  text-decoration: none;
+}/*# sourceMappingURL=styles.css.map */
